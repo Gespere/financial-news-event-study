@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/**
+!data/**/
+!data/**/README.md
+
+# Large data files
+*.csv
+*.parquet
+*.zip
+*.duckdb
+*.duckdb.wal
+
+# Trained models
+*.pkl
+*.joblib
+
+# System files
+.DS_Store
+Thumbs.db
