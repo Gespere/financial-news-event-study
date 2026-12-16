@@ -28,3 +28,15 @@ data/**
 # System files
 .DS_Store
 Thumbs.db
+
+# Temporary processing directories
+.tmp/
+*.tmp
+
+# DuckDB temporary storage
+*.duckdb.tmp/
+*.wal
+
+# Incomplete downloads
+*.part
+*.crdownload
