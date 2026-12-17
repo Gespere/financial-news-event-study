@@ -40,3 +40,6 @@ Thumbs.db
 # Incomplete downloads
 *.part
 *.crdownload
+
+# Allow aggregated analytical summary tables
+!outputs/tables/*.csv

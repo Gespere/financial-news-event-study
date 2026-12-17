@@ -1,0 +1,10 @@
+Metric,Value
+Original price observations,"29,677,722"
+Invalid trading dates,0
+Invalid adjusted closing prices,"13,959"
+Repeated price observations,0
+Conflicting price observations,0
+Retained price observations,"29,663,763"
+Securities without valid observations,0
+Processed securities,"7,693"
+Storage size (GiB),0.143

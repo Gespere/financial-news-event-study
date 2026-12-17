@@ -1,0 +1,2 @@
+total_observations,invalid_headlines,invalid_tickers,invalid_timestamps,flagged_observations,matched_observations,preliminary_observations,covered_observations,covered_tickers,missing_price_history,inconsistent_eligibility,missing_coverage_status
+5730854,0,0,0,410212,4898268,4535149,4401531,5959,0,0,0

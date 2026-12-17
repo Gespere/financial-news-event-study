@@ -1,0 +1,6 @@
+ticker,first_trading_date,last_trading_date,trading_observations,observations_in_period
+SPY,1993-01-29,2023-12-28,7785,3773
+QQQ,1999-03-10,2023-12-28,6243,3773
+IWM,2000-05-26,2020-06-19,5048,2886
+VTI,2001-06-15,2023-12-28,5670,3773
+VOO,2010-09-09,2023-12-28,3349,3349
