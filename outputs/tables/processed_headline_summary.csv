@@ -1,0 +1,2 @@
+total_articles,original_observations,modified_headlines,short_headlines,long_headlines,no_alphabetic_characters,ending_ellipsis,maximum_length_512,eligible_articles,excluded_articles,original_event_candidates,eligible_event_candidates,missing_eligibility,invalid_event_candidates
+2936464,5320642,59102,4500,85,10,54585,1,2931964,4500,1651307,1649213,0,0

@@ -1,0 +1,2 @@
+distinct_articles,original_observations,single_ticker_articles,multiple_ticker_articles,articles_with_10_or_more_tickers,articles_with_50_or_more_tickers,maximum_tickers,mean_tickers,inconsistent_dates,articles_with_price_coverage,invalid_headlines,invalid_urls,invalid_ticker_counts
+2936464,5320642.0,2045505,890959,36956,783,1704,1.8116,578,2516865,0,0,0

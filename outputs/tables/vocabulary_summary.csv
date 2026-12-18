@@ -1,0 +1,10 @@
+Statistic,Value
+Eligible articles,2931964.0
+Total tokens,29571038.0
+Unique tokens,309516.0
+Mean tokens per headline,10.085743890443402
+Type-token ratio (%),1.046686288117448
+Hapax legomena,150065.0
+Hapax share of vocabulary (%),48.48376174414247
+Tokens occurring exactly twice,43752.0
+Empty token lists,0.0

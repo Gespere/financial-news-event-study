@@ -1,0 +1,4 @@
+Representation,Token occurrences,Unique tokens,Occurrence share (%)
+Original corpus,29571038,309516,100.0
+Stopwords,4455273,63,15.066339571847292
+Filtered corpus,25115765,309453,84.9336604281527

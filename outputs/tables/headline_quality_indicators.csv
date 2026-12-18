@@ -1,0 +1,11 @@
+Quality indicator,Articles,Percentage
+total_articles,2936464,100.0
+fewer_than_three_words,4500,0.1532
+more_than_25_words,25867,0.8809
+more_than_50_words,85,0.0029
+no_alphabetic_characters,4,0.0001
+embedded_urls,144,0.0049
+potential_html_tags,13,0.0004
+potential_html_entities,3252,0.1107
+ending_ellipsis,54585,1.8589
+maximum_length_512,1,0.0
