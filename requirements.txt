@@ -1,5 +1,9 @@
+duckdb==1.5.6
 ipykernel
-duckdb
-pandas
-scikit-learn
+ipython
+joblib
 matplotlib
+numpy
+pandas
+psutil
+scikit-learn
