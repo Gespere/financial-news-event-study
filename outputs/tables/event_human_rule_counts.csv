@@ -1,0 +1,6 @@
+reference,analyst,deal,payout,results,other
+analyst,17,0,0,0,0
+deal,0,17,0,0,0
+payout,0,0,20,0,0
+results,0,0,0,19,0
+other,3,3,0,1,20

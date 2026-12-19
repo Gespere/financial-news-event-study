@@ -1,0 +1,6 @@
+category,ticker_days,firms_by_symbol,dates,headlines,shifted_days,multiple_rules,extreme_windows
+analyst,42289,3199,3361,50100.0,598.0,148.0,13.0
+deal,8098,2348,2799,9007.0,200.0,119.0,7.0
+other,414404,5592,3614,484851.0,23378.0,0.0,575.0
+payout,45254,3244,3216,47872.0,667.0,139.0,5.0
+results,41535,3712,3250,51419.0,523.0,0.0,45.0

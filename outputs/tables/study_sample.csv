@@ -1,0 +1,8 @@
+stage,unit,count
+Single-ticker candidates,articles,1649213
+Unique ticker link,articles,1649181
+Calendar match,articles,1649181
+Distinct ticker-days,ticker-days,1060146
+Consistent rule label,ticker-days,951002
+No adjacent ticker-day,ticker-days,552882
+Complete price window,ticker-days,551580
